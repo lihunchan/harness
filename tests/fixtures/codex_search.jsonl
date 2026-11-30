@@ -1,0 +1,7 @@
+{"type": "thread.started", "thread_id": "22222222-2222-4222-8222-222222222222"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_0", "type": "agent_message", "text": "I’ll check the release date on Python.org."}}
+{"type": "item.started", "item": {"id": "exec-22222222-2222-4222-8222-222222222222", "type": "web_search", "query": "", "action": {"type": "other"}}}
+{"type": "item.completed", "item": {"id": "exec-22222222-2222-4222-8222-222222222222", "type": "web_search", "query": "site:python.org/downloads/release/python-3140/ Python 3.14.0 Release Date", "action": {"type": "search", "query": "site:python.org/downloads/release/python-3140/ Python 3.14.0 Release Date"}, "results": "(clipped)"}}
+{"type": "item.completed", "item": {"id": "item_2", "type": "agent_message", "text": "I replied “pong,” and Python 3.14.0 was released on October 7, 2025 ([https://www.python.org/downloads/release/python-3140/](https://www.python.org/downloads/release/python-3140/))."}}
+{"type": "turn.completed", "usage": {"input_tokens": 66468, "cached_input_tokens": 55424, "cache_write_input_tokens": 0, "output_tokens": 559, "reasoning_output_tokens": 419}}

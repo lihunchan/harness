@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>圆桌 · Roundtable</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='9' r='6' fill='%23d97757'/%3E%3Ccircle cx='8.5' cy='22' r='6' fill='%2310a37f'/%3E%3Ccircle cx='23.5' cy='22' r='6' fill='%234c8df6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+
+  <aside id="sidebar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="1.5"/>
+        <circle cx="16" cy="6.5" r="4.5" fill="#d97757"/>
+        <circle cx="7.6" cy="21" r="4.5" fill="#10a37f"/>
+        <circle cx="24.4" cy="21" r="4.5" fill="#4c8df6"/>
+      </svg>
+      <div>
+        <div class="brand-name">圆桌</div>
+        <div class="brand-sub">Claude · GPT · Gemini</div>
+      </div>
+    </div>
+    <button type="button" id="new-room" class="btn btn-block">＋ 新话题</button>
+    <div class="side-label">历史话题</div>
+    <nav id="rooms" aria-label="历史话题"></nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+
+  <main id="main">
+    <header id="topbar">
+      <button type="button" id="toggle-side" class="icon-btn" title="显示 / 隐藏话题列表" aria-label="话题列表">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <div id="seats" aria-label="席位"></div>
+      <button type="button" id="toggle-files" class="btn btn-ghost" title="三个模型共用的文件夹">
+        工作区<span id="files-count" class="count" hidden></span>
+      </button>
+    </header>
+
+    <div id="runbar" hidden></div>
+    <div id="banner" hidden></div>
+
+    <section id="scroll" aria-live="polite">
+      <div id="timeline"></div>
+    </section>
+
+    <footer id="composer">
+      <div class="composer-card">
+        <textarea id="input" rows="1" autocomplete="off" spellcheck="false"></textarea>
+        <div class="composer-row">
+          <div class="seg" id="modes" role="radiogroup" aria-label="协作模式">
+            <button type="button" class="seg-btn" data-mode="discuss" role="radio">讨论</button>
+            <button type="button" class="seg-btn" data-mode="review" role="radio">评审</button>
+            <button type="button" class="seg-btn" data-mode="research" role="radio">调研</button>
+          </div>
+          <label class="opt" id="opt-rounds">最多
+            <select id="rounds" aria-label="最多讨论几轮">
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+            </select> 轮
+          </label>
+          <label class="opt" id="opt-lead" hidden>主笔
+            <select id="lead" aria-label="主笔"></select>
+          </label>
+          <div class="mentions" id="mentions"></div>
+          <div class="grow"></div>
+          <span class="kbd-hint">Enter 发送 · Shift+Enter 换行</span>
+          <button type="button" id="send" class="btn btn-primary">发送</button>
+        </div>
+      </div>
+      <div id="mode-hint" class="mode-hint"></div>
+    </footer>
+  </main>
+
+  <aside id="files" hidden>
+    <div class="files-head">
+      <div>
+        <div class="files-title">共享工作区</div>
+        <div class="files-sub">三个模型共用的文件夹</div>
+      </div>
+      <button type="button" id="reveal" class="btn btn-small">在访达中打开</button>
+    </div>
+    <div id="file-list"></div>
+  </aside>
+
+</div>
+
+<div id="popover" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast" hidden role="status"></div>
+
+<script src="/static/markdown.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

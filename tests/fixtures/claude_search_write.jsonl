@@ -1,0 +1,69 @@
+{"type": "system", "subtype": "init", "session_id": "11111111-1111-4111-8111-111111111111", "model": "claude-fable-5-2", "tools": ["Edit", "Glob", "Grep", "Read", "WebFetch", "WebSearch", "Write"], "permissionMode": "acceptEdits"}
+{"type": "system", "subtype": "status", "status": "requesting"}
+{"type": "stream_event", "event": {"type": "message_start", "message": {"id": "msg_011ChYjD4BtrT2DVspBtMhGu", "type": "message", "role": "assistant", "model": "claude-fable-5-2", "content": []}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_start", "index": 0, "content_block": {"type": "text", "text": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "The"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " word was"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": ":"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " pong"}}, "parent_tool_use_id": null}
+{"type": "assistant", "message": {"id": "msg_011ChYjD4BtrT2DVspBtMhGu", "role": "assistant", "model": "claude-fable-5-2", "content": [{"type": "text", "text": "The word was: pong"}]}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_stop", "index": 0}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_start", "index": 1, "content_block": {"type": "tool_use", "id": "toolu_01QrfZsEZzoPnhuyLhiBtpVC", "name": "WebSearch", "input": {}, "caller": {"type": "direct"}}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 1, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "assistant", "message": {"id": "msg_011ChYjD4BtrT2DVspBtMhGu", "role": "assistant", "model": "claude-fable-5-2", "content": [{"type": "tool_use", "id": "toolu_01QrfZsEZzoPnhuyLhiBtpVC", "name": "WebSearch", "input": {"query": "Python 3.14.0 release date", "mode": "standard"}, "caller": {"type": "direct"}}]}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_stop", "index": 1}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "message_delta", "delta": {"stop_reason": "tool_use", "stop_sequence": null, "stop_details": null, "container": null}, "context_management": {"applied_edits": []}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "message_stop"}, "parent_tool_use_id": null}
+{"type": "rate_limit_event", "rate_limit_info": {"status": "allowed", "unifiedWindows": {"five_hour": {"utilization": 0.25, "status": "allowed"}, "seven_day": {"utilization": 0.5, "status": "allowed"}}}}
+{"type": "user", "message": {"role": "user", "content": [{"tool_use_id": "toolu_01QrfZsEZzoPnhuyLhiBtpVC", "type": "tool_result", "content": "Web search results for query: \"Python 3.14.0 release date\"\n\nLinks: [{\"title\":\"Python 3.14.0\",\"url\":\"https://python.org/downloads/release/python-3140\"},{\"title\":…"}]}, "parent_tool_use_id": null}
+{"type": "system", "subtype": "status", "status": "requesting"}
+{"type": "stream_event", "event": {"type": "message_start", "message": {"id": "msg_011ChYjDVGXE6Yata1QrTcsQ", "type": "message", "role": "assistant", "model": "claude-fable-5-2", "content": []}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_start", "index": 0, "content_block": {"type": "tool_use", "id": "toolu_01WG4EqGX95tW7NjwHpNF4U6", "name": "Write", "input": {}, "caller": {"type": "direct"}}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "input_json_delta", "partial_json": ""}}, "parent_tool_use_id": null}
+{"type": "assistant", "message": {"id": "msg_011ChYjDVGXE6Yata1QrTcsQ", "role": "assistant", "model": "claude-fable-5-2", "content": [{"type": "tool_use", "id": "toolu_01WG4EqGX95tW7NjwHpNF4U6", "name": "Write", "input": {"file_path": "/work/probe-claude/note-claude.md", "content": "Python 3.14.0 was released on October 7, 2025.\n"}, "caller": {"type": "direct"}}]}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_stop", "index": 0}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "message_delta", "delta": {"stop_reason": "tool_use", "stop_sequence": null, "stop_details": null, "container": null}, "context_management": {"applied_edits": []}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "message_stop"}, "parent_tool_use_id": null}
+{"type": "user", "message": {"role": "user", "content": [{"tool_use_id": "toolu_01WG4EqGX95tW7NjwHpNF4U6", "type": "tool_result", "content": "File created successfully at: /work/probe-claude/…"}]}, "parent_tool_use_id": null}
+{"type": "system", "subtype": "status", "status": "requesting"}
+{"type": "stream_event", "event": {"type": "message_start", "message": {"id": "msg_011ChYjDeNTT6BS7wPkQfNxA", "type": "message", "role": "assistant", "model": "claude-fable-5-2", "content": []}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_start", "index": 0, "content_block": {"type": "text", "text": ""}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "Python 3.14.0"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " was released on October 7,"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " 2025.\n\nSources"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": ":\n- [Python 3"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": ".14.0 "}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "release"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": " page](https://python.org/"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "downloads/release/python-"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "3140)\n- [PE"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "P 745 – Python "}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "3.14 Release Sch"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "edule](https://peps."}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "python.org/pep-0"}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": "745/)"}}, "parent_tool_use_id": null}
+{"type": "assistant", "message": {"id": "msg_011ChYjDeNTT6BS7wPkQfNxA", "role": "assistant", "model": "claude-fable-5-2", "content": [{"type": "text", "text": "Python 3.14.0 was released on October 7, 2025.\n\nSources:\n- [Python 3.14.0 release page](https://python.org/downloads/release/python-3140)\n- [PEP 745 – Python 3.14 Release Schedule](https://peps.python.org/pep-0745/)"}]}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "content_block_stop", "index": 0}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "message_delta", "delta": {"stop_reason": "end_turn", "stop_sequence": null, "stop_details": null, "container": null}, "context_management": {"applied_edits": []}}, "parent_tool_use_id": null}
+{"type": "stream_event", "event": {"type": "message_stop"}, "parent_tool_use_id": null}
+{"type": "result", "subtype": "success", "is_error": false, "result": "Python 3.14.0 was released on October 7, 2025.\n\nSources:\n- [Python 3.14.0 release page](https://python.org/downloads/release/python-3140)\n- [PEP 745 – Python 3.14 Release Schedule](https://peps.python.org/pep-0745/)", "session_id": "11111111-1111-4111-8111-111111111111", "num_turns": 3, "usage": {"input_tokens": 8, "cache_read_input_tokens": 26814, "cache_creation_input_tokens": 1812, "output_tokens": 359}}
